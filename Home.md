@@ -16,33 +16,33 @@
 ## Listado de Escenarios
 
 ### 1. Funcionalidad Login
-   - EP001 - Debería permitir iniciar sesión con un usuario existente: Probar si el sistema realiza en login correctamente al proporcionale credenciales válidas
+   - **EP001 - Debería permitir iniciar sesión con un usuario existente:** Probar si el sistema realiza en login correctamente al proporcionale credenciales válidas
 
-### 2. Post
-   - EP002 - Debería permitir crear un post con un título y descripción aleatoria: Probar si el sistema permite crear un post correctamente con datos aleatorios
-   - EP003 - Debería mostrar los posts creados en la lista de posts: Probar si Ghost Muestra una lista de los Posts Creados hasta el momento.
-   - EP004 - Debería visualizar un post y validar título y contenido: Probar si Ghost muestra un Post y su contenido
-   - EP005 - Debería permitir al usuario editar un post existente: Probar si un usuario autenticado puede cambiar partes de un Post.
-   - EP006 - Debería permitir despublicar un post existente: Probar si un usuario autenticado puede "quitar" un post de la lista de los Posts que están publicados. En ciertos casos los posts pueden ser creados pero se mantienen como "Borradores" que no son visibles para los usuarios.
-   - EP007 - Debería permitir al usuario eliminar un post existente: Probar si un usuario autenticado puede borrar por completo un Post y su contenido. Esta acción es diferente a Despublicar.
+### 2. Funcionalidad Post
+   - **EP002 - Debería permitir crear un post con un título y descripción aleatoria:** Probar si el sistema permite crear un post correctamente con datos aleatorios
+   - **EP003 - Debería mostrar los posts creados en la lista de posts:** Probar si Ghost Muestra una lista de los Posts Creados hasta el momento.
+   - **EP004 - Debería visualizar un post y validar título y contenido:** Probar si Ghost muestra un Post y su contenido
+   - **EP005 - Debería permitir al usuario editar un post existente:** Probar si un usuario autenticado puede cambiar partes de un Post.
+   - **EP006 - Debería permitir despublicar un post existente:** Probar si un usuario autenticado puede "quitar" un post de la lista de los Posts que están publicados. En ciertos casos los posts pueden ser creados pero se mantienen como "Borradores" que no son visibles para los usuarios.
+   - **EP007 - Debería permitir al usuario eliminar un post existente:** Probar si un usuario autenticado puede borrar por completo un Post y su contenido. Esta acción es diferente a Despublicar.
 
-### 3. Tag
-   - EP008 - Debería permitir crear y visualizar un nuevo tag: Probar si un usuario autenticado puede ver las etiquetas y crear nuevas.
-   - EP009 - Debería permitir editar un tag existente: Probar si un usuario autenticado puede cambiar el nombre o el "slug" de una etiqueta existente.
-   - EP010 - Debería permitir eliminar un tag y verificar que ya no esté en la lista: Probar si un usuario autenticado puede borrar por completo una etiqueta.
+### 3. Funcionalidad Tag
+   - **EP008 - Debería permitir crear y visualizar un nuevo tag:** Probar si un usuario autenticado puede ver las etiquetas y crear nuevas.
+   - **EP009 - Debería permitir editar un tag existente:** Probar si un usuario autenticado puede cambiar el nombre o el "slug" de una etiqueta existente.
+   - **EP010 - Debería permitir eliminar un tag y verificar que ya no esté en la lista:** Probar si un usuario autenticado puede borrar por completo una etiqueta.
 
-### 4. Página
-   - EP011 - Debería permitir crear y visualizar una nueva página
-   - EP012 - Debería permitir ver una página existente en la lista de páginas
-   - EP013 - Debería validar los detalles de una página existente
-   - EP014 - Debería permitir al usuario editar una página existente
-   - EP015 - Debería permitir despublicar una página existente
-   - EP016 - Debería permitir eliminar una página existente
+### 4. Funcionalidad Página
+   - **EP011 - Debería permitir crear y visualizar una nueva página**: Probar si un usuario autenticado puede ver y crear páginas nuevas que puedan ser agregadas a las existentes en el sitio
+   - **EP012 - Debería permitir ver una página existente en la lista de páginas**: Probar si un usuario autenticado puede abrir una página específica.
+   - **EP013 - Debería validar los detalles de una página existente**: Probar si un usuario autenticado puede ver detalles de una página específica, como son la URL de la página, la fecha de su publicación, etiquetas, nivel de acceso, entre otros.
+   - **EP014 - Debería permitir al usuario editar una página existente**: Probar si un usuario autenticado puede hacer modificaciones en el contenido o los detalles de una página.
+   - **EP015 - Debería permitir despublicar una página existente**: Probar si un usuario autenticado puede "quitar" una página de la lista de páginas que están publicados. En ciertos casos las páginas pueden ser creadas pero se mantienen como "Borradores" que no son visibles dentro del sitio.
+   - **EP016 - Debería permitir eliminar una página existente**: Probar si un usuario autenticado puede borrar completamente todo el contenido de una página.
 
-### 5. Miembro
-   - EP017 - Debería permitir crear y visualizar un nuevo miembro
-   - EP018 - Debería permitir ver la lista de miembros
-   - EP019 - Debería permitir al usuario editar un miembro existente
-   - EP020 - Debería permitir eliminar un miembro existente
+### 5. Funcionalidad Miembro
+   - **EP017 - Debería permitir crear y visualizar un nuevo miembro**
+   - **EP018 - Debería permitir ver la lista de miembros**
+   - **EP019 - Debería permitir al usuario editar un miembro existente**
+   - **EP020 - Debería permitir eliminar un miembro existente**
 
 ---
