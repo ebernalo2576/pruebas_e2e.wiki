@@ -1,1 +1,1 @@
-Welcome to the pruebas_e2e wiki!
+# Pruebas Automatizadas equipo 7
