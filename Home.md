@@ -51,3 +51,6 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que tambien elimina su acceso.
 
 ---
+## Pros y Contras de Kraken
+
+## Pros y Contras de Cypress
