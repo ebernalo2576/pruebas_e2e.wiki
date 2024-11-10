@@ -65,6 +65,7 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
 - En Windows existen ciertas limitaciones ya que ciertos comandos funcionan desde la consola de PowerShell o WSL, aunque la herramienta funciona en varios sistemas operativos.
 - Los Logs de errores no son muy explicativos, por lo que encontrar un error puede ser algo más complicado
 - un IDE como Visual Studio Code o WebStrom de IntelliJ no logran detectar la sintaxis de los features
+- No se pudo encontrar un modo de ejecutar un feature especifico a través de la línea de comandos.
 
 ## Pros y Contras de Cypress
 
@@ -78,3 +79,9 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
 - Para utilizar algunas funcionalidades se requiere pagar el costo de la licencia Cloud.
 - Se requiere un nivel medio o avanzado de Javascript para poder personalizar comandos de Cypress
 - La Grabación de Videos no funciona desde la interfaz gráfica, por lo que se debe ejecutar en modo "headless" para tener la grabacion de las pruebas.
+- Ciertos errores de Javascript ajenos a la aplicación impiden que la ejecución de una prueba se haga de manera completa, por lo que se requiere agregar una función que ignore ese error
+
+---
+
+### Conclusiones
+Las herramientas utilizadas cumplen con las funcionalidades de ejecutar pruebas en aplicaciones web de manera consistente, aunque Cypress ha demostrado tener una documentación más amplia y ofrece una interfaz gráfica para realizar la ejecución de pruebas de un modo más intuitivo, lo que facilita la corrección de errores y la revisión de los pasos. Por otro lado, Kraken posee un lenguaje de especificación basado en Cucumber que es fácil de entender comparado con otras herramientas de testing.
