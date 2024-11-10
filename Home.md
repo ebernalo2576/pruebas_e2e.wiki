@@ -48,9 +48,33 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
    - **EP017 - Debería permitir crear y visualizar un nuevo miembro**: Probar que un usuario autenticado pueda agregar nuevos miembros
    - **EP018 - Debería permitir ver la lista de miembros**: Probar que un usuario autenticado pueda Ver la lista de todos los miembros
    - **EP019 - Debería permitir al usuario editar un miembro existente**: Probar que un usuario autenticado cambiar el nombre o correo de un miembro existente.
-   - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que tambien elimina su acceso.
+   - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
 
 ---
 ## Pros y Contras de Kraken
+### Pros
+- Kraken permite realizar pruebas automatizadas con un lenguaje de especificación conocido como Cucumber, con herramientas ya existentes, lo que permite adaptarse rápidamente a la herramienta
+- Kraken puede correr en varias plataformas como Windows y Linux, lo que facilita su uso
+- Kraken incorpora Monkeys y la generación de valores aleatorios como parte de las funcionalidades, por lo que no se requiere instalar librerías adicionales para esto.
+- Kraken genera un detalle de Pantallazos que permite tener un reporte de lo que ocurre durante las pruebas.
+- Kraken además tiene funcionalidades para hacer testing en dispositivos Móviles android.
+
+### Contras
+- Kraken no posee una documentación extensiva, lo que dificulta un poco el aprendizaje o la resolución de problemas.
+- Se requiere en algunos casos la instalación de ciertas dependencias aún cuando no se vayan a utilizar.
+- En Windows existen ciertas limitaciones ya que ciertos comandos funcionan desde la consola de PowerShell o WSL, aunque la herramienta funciona en varios sistemas operativos.
+- Los Logs de errores no son muy explicativos, por lo que encontrar un error puede ser algo más complicado
+- un IDE como Visual Studio Code o WebStrom de IntelliJ no logran detectar la sintaxis de los features
 
 ## Pros y Contras de Cypress
+
+### Pros
+- Cypress es una herramienta con una documentacion detallada y tutoriales de uso que facilitan el aprendizaje.
+- Cypress presenta una herramienta gráfica para la creacion de proyectos nuevos y la ejecución de "Specs" directamente desde la interfaz gráfica
+- El detalle de los errores es alto y permite entender los issues en las pruebas de manera más facil.
+- La sintaxis de las funciones es fácil de entender para un desarrollador, por lo que su uso por parte de desarrolladores facilita la implementación.
+
+### Contras
+- Para utilizar algunas funcionalidades se requiere pagar el costo de la licencia Cloud.
+- Se requiere un nivel medio o avanzado de Javascript para poder personalizar comandos de Cypress
+- La Grabación de Videos no funciona desde la interfaz gráfica, por lo que se debe ejecutar en modo "headless" para tener la grabacion de las pruebas.
