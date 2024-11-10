@@ -1,3 +1,5 @@
+# Wiki Pruebas Automatizadas Equipo 7
+
 ## Listado de Funcionalidades:
 
 1. ### Login
