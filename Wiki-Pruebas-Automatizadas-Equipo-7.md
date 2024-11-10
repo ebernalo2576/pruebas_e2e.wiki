@@ -38,9 +38,9 @@
    - **EP016 - Debería permitir eliminar una página existente**: Probar si un usuario autenticado puede borrar completamente todo el contenido de una página.
 
 ### 5. Funcionalidad Miembro
-   - **EP017 - Debería permitir crear y visualizar un nuevo miembro**
-   - **EP018 - Debería permitir ver la lista de miembros**
-   - **EP019 - Debería permitir al usuario editar un miembro existente**
-   - **EP020 - Debería permitir eliminar un miembro existente**
+   - **EP017 - Debería permitir crear y visualizar un nuevo miembro**: Probar que un usuario autenticado pueda agregar nuevos miembros
+   - **EP018 - Debería permitir ver la lista de miembros**: Probar que un usuario autenticado pueda Ver la lista de todos los miembros
+   - **EP019 - Debería permitir al usuario editar un miembro existente**: Probar que un usuario autenticado cambiar el nombre o correo de un miembro existente.
+   - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que tambien elimina su acceso.
 
 ---
