@@ -1,5 +1,3 @@
-# Pruebas Automatizadas equipo 7
-
 ## Listado de Funcionalidades:
 
 1. **Login**: Esta funcionalidad permite la autenticación de un usuario en Ghost Admin y es requerida para cualquier acción dentro de la aplicación
