@@ -27,7 +27,7 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
 Esta funcionalidad permite la visualización, creación, modificación, eliminación y en general la administración de Miembros, los cuales son usuarios con acceso al contenido publicado en el Sitio generado por Ghost.
 
 
-## Listado de Escenarios
+## Listado de Escenarios (Version RC)
 
 ### 1. Funcionalidad Login
    - **EP001 - Debería permitir iniciar sesión con un usuario existente:** Probar si el sistema realiza en login correctamente al proporcionale credenciales válidas
@@ -58,6 +58,8 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
    - **EP018 - Debería permitir ver la lista de miembros**: Probar que un usuario autenticado pueda Ver la lista de todos los miembros
    - **EP019 - Debería permitir al usuario editar un miembro existente**: Probar que un usuario autenticado cambiar el nombre o correo de un miembro existente.
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
+
+## Listado de Escenarios (Version Base)
 
 
 ### Resumen Pros y Contras 
