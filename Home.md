@@ -24,6 +24,7 @@ El resumen de los pros y los contras de las herramientas para regresión visual 
 
 ### Estrategias de Pruebas
 [Estrategia 1](http://)
+
 [Estrategia 2](http://)
 
 
