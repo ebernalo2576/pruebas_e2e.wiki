@@ -26,6 +26,9 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
 5. ### Miembros
 Esta funcionalidad permite la visualización, creación, modificación, eliminación y en general la administración de Miembros, los cuales son usuarios con acceso al contenido publicado en el Sitio generado por Ghost.
 
+6. ### Configuracion General
+Esta funcionalidad permite ajustar valores que afectan el comportamiento y la visualización del contenido 
+
 
 ## Listado de Escenarios (Version RC)
 
@@ -60,6 +63,7 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
 
 ## Listado de Escenarios (Version Base)
+
 ### 2. Funcionalidad Post
    - **EP002 - Debería permitir crear un post con un título y descripción aleatoria:** Probar si el sistema permite crear un post correctamente con datos aleatorios
 
@@ -83,7 +87,13 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
 
 
-### Resumen Pros y Contras 
+### 6. Configuración General
+   - **EP021 - Debería permitir al usuario cambiar la configuración general del sitio y guardar los cambios**: Probar que un usuario autenticado puede modificar alguno de los valores de la configuración de Ghost y guardar los cambios correctamente. 
+
+
+
+
+## Resumen Pros y Contras 
 El resumen de los pros y los contras de las herramientas para regresión visual utilizadas ( ResembleJS, PixelMatch, BackstopJS).
 
 
