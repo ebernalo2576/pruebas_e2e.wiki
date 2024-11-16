@@ -31,8 +31,6 @@ El resumen de los pros y los contras de las herramientas para regresión visual 
 [Enlace al Video](http://)
 
 
----
-[Entrega Semana 5](Entrega-Semana-5)
 
 
 
