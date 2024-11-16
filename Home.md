@@ -60,6 +60,27 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
 
 ## Listado de Escenarios (Version Base)
+### 2. Funcionalidad Post
+   - **EP002 - Debería permitir crear un post con un título y descripción aleatoria:** Probar si el sistema permite crear un post correctamente con datos aleatorios
+
+   - **EP005 - Debería permitir al usuario editar un post existente:** Probar si un usuario autenticado puede cambiar partes de un Post.
+
+   - **EP007 - Debería permitir al usuario eliminar un post existente:** Probar si un usuario autenticado puede borrar por completo un Post y su contenido. Esta acción es diferente a Despublicar.
+
+### 3. Funcionalidad Tag
+   - **EP008 - Debería permitir crear y visualizar un nuevo tag:** Probar si un usuario autenticado puede ver las etiquetas y crear nuevas.
+
+   - **EP010 - Debería permitir eliminar un tag y verificar que ya no esté en la lista:** Probar si un usuario autenticado puede borrar por completo una etiqueta.
+
+### 4. Funcionalidad Página
+   - **EP011 - Debería permitir crear y visualizar una nueva página**: Probar si un usuario autenticado puede ver y crear páginas nuevas que puedan ser agregadas a las existentes en el sitio
+
+   - **EP014 - Debería permitir al usuario editar una página existente**: Probar si un usuario autenticado puede hacer modificaciones en el contenido o los detalles de una página.
+
+### 5. Funcionalidad Miembro
+   - **EP017 - Debería permitir crear y visualizar un nuevo miembro**: Probar que un usuario autenticado pueda agregar nuevos miembros
+
+   - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
 
 
 ### Resumen Pros y Contras 
