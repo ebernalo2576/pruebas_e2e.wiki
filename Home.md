@@ -32,9 +32,6 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 
 ## Listado de Escenarios (Version RC)
 
-### 1. Funcionalidad Login
-   - **EP001 - Debería permitir iniciar sesión con un usuario existente:** Probar si el sistema realiza en login correctamente al proporcionale credenciales válidas
-
 ### 2. Funcionalidad Post
    - **EP002 - Debería permitir crear un post con un título y descripción aleatoria:** Probar si el sistema permite crear un post correctamente con datos aleatorios
    - **EP003 - Debería mostrar los posts creados en la lista de posts:** Probar si Ghost Muestra una lista de los Posts Creados hasta el momento.
@@ -62,6 +59,9 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
    - **EP019 - Debería permitir al usuario editar un miembro existente**: Probar que un usuario autenticado cambiar el nombre o correo de un miembro existente.
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
 
+### 6. Configuración General
+   - **EP021 - Debería permitir al usuario cambiar la configuración general del sitio y guardar los cambios**: Probar que un usuario autenticado puede modificar alguno de los valores de la configuración de Ghost y guardar los cambios correctamente. 
+
 ## Listado de Escenarios (Version Base)
 
 ### 2. Funcionalidad Post
@@ -85,11 +85,6 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
    - **EP017 - Debería permitir crear y visualizar un nuevo miembro**: Probar que un usuario autenticado pueda agregar nuevos miembros
 
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
-
-
-### 6. Configuración General
-   - **EP021 - Debería permitir al usuario cambiar la configuración general del sitio y guardar los cambios**: Probar que un usuario autenticado puede modificar alguno de los valores de la configuración de Ghost y guardar los cambios correctamente. 
-
 
 
 
