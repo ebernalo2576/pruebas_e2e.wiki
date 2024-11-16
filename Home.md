@@ -1,6 +1,4 @@
-# Wiki Pruebas Automatizadas Equipo 7
-
-## Entrega Semana 6
+# Wiki Pruebas Automatizadas Equipo 7 - Entrega Semana 6
 
 ### Integrantes
 
