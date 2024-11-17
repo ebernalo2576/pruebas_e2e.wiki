@@ -88,11 +88,12 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 - **Fácil de integrar**: Compatible con flujos personalizados y herramientas como Puppeteer o Playwright.
 - **Simplicidad**: Requiere una configuración mínima.
 
-**BackstopJS:**
-- **Robustez**: Maneja múltiples escenarios, resoluciones y estados en proyectos complejos.
-- **Reportes detallados**: Ofrece visualización clara de las diferencias con capturas y resultados fáciles de interpretar.
-- **Configuración avanzada**: Permite escenarios personalizados y manejo dinámico de rutas.
-- **Interfaz visual**: Genera reportes gráficos, útiles para debugging y análisis.
+**ResembleJS:**
+- **Flexibilidad en la Configuración**: Permite configurar umbrales de tolerancia para detectar diferencias más significativas o ignorar pequeños cambios.
+- **Reportes Detallados**: Genera un informe visual con las áreas de diferencia resaltadas, haciendo más claro dónde están los cambios.
+- **Fácil Integración**: Compatible con muchas herramientas de prueba automatizada como Cypress.
+- **Soporte para Comparaciones No Exactas**: Útil cuando se espera algún grado de variación en las imágenes debido a diferencias en los navegadores o sistemas operativos.
+- **Personalización**: Permite configurar cómo se identifican y destacan las diferencias, ajustándose a distintos casos de prueba.
 
 ### Contras
 **PixelMatch:**
@@ -100,14 +101,15 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 - **Limitado en escalabilidad**: No es adecuado para manejar un gran número de capturas.
 - **Funcionalidades básicas**: Carece de soporte para flujos de trabajo avanzados o múltiples resoluciones.
 
-**BackstopJS:**
-- **Requiere más recursos**: Consume más tiempo y memoria en comparación con PixelMatch.
-- **Curva de aprendizaje**: La configuración inicial puede ser compleja para equipos sin experiencia.
-- **Dependencias externas**: Requiere herramientas adicionales como Puppeteer o Playwright para capturas.
+**ResembleJS:**
+- **Rendimiento**: Puede ser más lento en imágenes grandes o en comparaciones complejas debido a la cantidad de análisis detallado que realiza.
+- **Requiere Node.js**: Es necesario un entorno Node.js para utilizar la herramienta, lo que puede no ser ideal en ciertos sistemas o proyectos.
+- **Menos Optimizado para Grandes Volúmenes**: Si necesitas comparar cientos o miles de imágenes, podría no ser la opción más eficiente.
+- **Documentación Limitada**: La documentación no siempre cubre casos avanzados, lo que puede requerir exploración adicional.
 
 ### Conclusión
-Si necesitas una herramienta **ligera y rápida** para tareas simples o proyectos pequeños, **PixelMatch** es la elección adecuada por su simplicidad y facilidad de integración.  
-Por otro lado, si trabajas en un proyecto **más complejo**, con múltiples escenarios o resoluciones, y necesitas reportes gráficos detallados, **BackstopJS** es la mejor opción debido a su robustez y capacidades avanzadas.
+- Usa ResembleJS si necesitas una herramienta flexible que tolere pequeñas diferencias y genere reportes detallados..  
+- Opta por PixelMatch si valoras el rendimiento y la comparación exacta de imágenes en proyectos donde las imágenes deben ser idénticas.
 
 
 
