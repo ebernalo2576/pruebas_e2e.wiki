@@ -75,6 +75,8 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 
    - **EP020 - Debería permitir eliminar un miembro existente**: Probar que un usuario autenticado puede borrar por completo un miembro lo que también elimina su acceso.
 
+### 6. Configuración General
+   - **EP021 - Debería permitir al usuario cambiar la configuración general del sitio y guardar los cambios**: Probar que un usuario autenticado puede modificar alguno de los valores de la configuración de Ghost y guardar los cambios correctamente. 
 
 
 ### Pros y Contras de PixelMatch y BackstopJS
