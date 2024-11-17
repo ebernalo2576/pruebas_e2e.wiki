@@ -118,13 +118,13 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 ***
 
 ### Estrategias de Pruebas
-[Estrategia 1](https://uniandes-my.sharepoint.com/:w:/g/personal/hv_lopez_uniandes_edu_co/EU4LEQ-UZJJLt6CAFnnJY0kBOdQNfhGnARLTM2NLEt2jvA?e=YgqPP5)
+[Estrategia 1](https://uniandes-my.sharepoint.com/:w:/g/personal/hv_lopez_uniandes_edu_co/EfUJwU-_tdlDtkTijxh2XL8B9GVSBT4MAwS6DPOxnF2b7w?e=9ZTqkm)
 
-[Estrategia 2](https://uniandes-my.sharepoint.com/:w:/g/personal/hv_lopez_uniandes_edu_co/ESMMJnhcQ05ArcnAyAXsrhsBAu-DKjbVge483zHiJsBTUw?e=metlx3)
+[Estrategia 2](https://uniandes-my.sharepoint.com/:w:/g/personal/hv_lopez_uniandes_edu_co/ESMMJnhcQ05ArcnAyAXsrhsB_2IndTXqkDfnv-XsyLNCww?e=Ll9mkA)
 
 
 ### Video
-[Enlace al Video](http://)
+[Enlace al Video](https://www.youtube.com/watch?v=cQxYrAzWqH0)
 
 
 
