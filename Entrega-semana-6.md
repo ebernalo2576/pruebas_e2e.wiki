@@ -18,6 +18,7 @@ Esta funcionalidad permite la visualización, creación, modificación, eliminac
 6. ### Configuracion General
 Esta funcionalidad permite ajustar valores que afectan el comportamiento y la visualización del contenido 
 
+***
 
 ## Listado de Escenarios (Version RC)
 
@@ -51,6 +52,8 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 ### 6. Configuración General
    - **EP021 - Debería permitir al usuario cambiar la configuración general del sitio y guardar los cambios**: Probar que un usuario autenticado puede modificar alguno de los valores de la configuración de Ghost y guardar los cambios correctamente. 
 
+***
+
 ## Listado de Escenarios (Version Base)
 
 ### 2. Funcionalidad Post
@@ -78,8 +81,9 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 ### 6. Configuración General
    - **EP021 - Debería permitir al usuario cambiar la configuración general del sitio y guardar los cambios**: Probar que un usuario autenticado puede modificar alguno de los valores de la configuración de Ghost y guardar los cambios correctamente. 
 
+***
 
-### Pros y Contras de PixelMatch y BackstopJS
+### Pros y Contras de PixelMatch y ResembleJS
 
 ### Pros
 **PixelMatch:**
@@ -111,7 +115,7 @@ Esta funcionalidad permite ajustar valores que afectan el comportamiento y la vi
 - Usa ResembleJS si necesitas una herramienta flexible que tolere pequeñas diferencias y genere reportes detallados..  
 - Opta por PixelMatch si valoras el rendimiento y la comparación exacta de imágenes en proyectos donde las imágenes deben ser idénticas.
 
-
+***
 
 ### Estrategias de Pruebas
 [Estrategia 1](https://uniandes-my.sharepoint.com/:w:/g/personal/hv_lopez_uniandes_edu_co/EU4LEQ-UZJJLt6CAFnnJY0kBOdQNfhGnARLTM2NLEt2jvA?e=YgqPP5)
