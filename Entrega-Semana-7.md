@@ -1,3 +1,5 @@
+Los 120 escenario se desarrollo en la carpeta rc_pruebas_cypress con Cypress 
+
 # Funcionalidades
 
 ### 1. Login
