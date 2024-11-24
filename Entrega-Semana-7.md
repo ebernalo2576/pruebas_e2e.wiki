@@ -175,6 +175,29 @@ Estos datos fueron organizados en:
 
 Este método tiene como característica principal su constancia, ya que las pruebas siempre utilizan los mismos datos. Los archivos `.json` fueron importados desde la carpeta "Fixture", donde se iteraron para cubrir diferentes casos de prueba. Asimismo, los datos definidos directamente en el código fueron manipulados de forma similar, utilizando listas para ejecutar múltiples iteraciones del mismo escenario de prueba.
 
+Los archivos .json se encuentran en la ruta /pruebas_e2e/rc_pruebas_cypress/cypress/fixtures/members-a-priori.json y son los siguientes:
+
+- Miembros 
+
+/pruebas_e2e/rc_pruebas_cypress/cypress/fixtures/members-a-priori.json
+
+- Post
+
+/pruebas_e2e/rc_pruebas_cypress/cypress/fixtures/post-a-priori.json
+
+- Páginas
+
+/pruebas_e2e/rc_pruebas_cypress/cypress/fixtures/page-a-priori.json
+
+- Tags
+
+/pruebas_e2e/rc_pruebas_cypress/cypress/fixtures/tags-a-priori.json
+
+- Settings
+
+/pruebas_e2e/rc_pruebas_cypress/cypress/fixtures/settings-a-priori.json
+
+
 ---
 
 ### Datos Pseudo Aleatorios:
@@ -182,6 +205,29 @@ El enfoque de **datos pseudo aleatorios** combina la estructura predefinida con 
 
 - Se utilizó **Mockaroo** para generar datos pseudo aleatorios a través de su API, creando un esquema personalizado con los campos necesarios para las pruebas. 
 - Los datos fueron generados dinámicamente utilizando el esquema definido en Mockaroo y posteriormente recuperados mediante peticiones a su API para ser utilizados en las pruebas.
+
+Las APIs usadas son:
+
+- Miembros
+
+https://my.api.mockaroo.com/a_priori.json?key=99771540
+
+- Post
+
+https://my.api.mockaroo.com/posts-pseudo-aleatorio.json?key=aff162e0
+
+- Páginas
+
+https://my.api.mockaroo.com/page-pseudo-aleatorio.json?key=6fad6d30
+
+- Tags
+
+https://my.api.mockaroo.com/settings-pseudo-aleatorio.json?key=f0c0d4e0
+
+- Settings
+
+https://my.api.mockaroo.com/settings-pseudo-aleatorio.json?key=f0c0d4e0
+
 
 Esta estrategia permite probar el comportamiento de la aplicación con datos que aparentan ser aleatorios pero que se generan dentro de un conjunto controlado, manteniendo un balance entre variabilidad y consistencia.
 
