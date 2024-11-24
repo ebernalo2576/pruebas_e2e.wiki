@@ -9,11 +9,11 @@ Esta semana, la estrategia de pruebas fue ajustada para incluir el patrón **Pag
 
 ## Enfoques para la Creación de Datos
 
-### Datos Predefinidos:
-En la semana 7, al probar la aplicación Ghost, se utilizó un enfoque basado en **datos predefinidos**, en el cual se creó un conjunto de datos estático que incluye:
+### Pool de Datos Predefinidos (A-Priori):
+En la semana 7, al probar la aplicación Ghost, se utilizó un enfoque basado en **pool de datos predefinidos (A-Priori)**, en el cual se creó un conjunto de datos estático que incluye:
 
 - Archivos `.json`.
-- Datos integrados directamente en el código.
+- Datos generados manualmente directamente en el código.
 
 Estos datos fueron organizados en:
 
@@ -22,7 +22,7 @@ Estos datos fueron organizados en:
 - **Textos**.
 - **Números**.
 
-Este método tiene como característica principal su constancia, ya que las pruebas siempre utilizan los mismos datos. Los archivos `.json` fueron importados directamente al código base, donde se iteraron para cubrir diferentes casos de prueba. Asimismo, los datos definidos directamente en el código fueron manipulados de forma similar, utilizando listas para ejecutar múltiples iteraciones del mismo escenario de prueba.
+Este método tiene como característica principal su constancia, ya que las pruebas siempre utilizan los mismos datos. Los archivos `.json` fueron importados desde la carpeta "Fixture", donde se iteraron para cubrir diferentes casos de prueba. Asimismo, los datos definidos directamente en el código fueron manipulados de forma similar, utilizando listas para ejecutar múltiples iteraciones del mismo escenario de prueba.
 
 ---
 
